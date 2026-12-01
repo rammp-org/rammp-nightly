@@ -1,0 +1,21 @@
+repositories:
+  rammp-interfaces-ros2:
+    type: git
+    url: https://github.com/rammp-org/rammp-interfaces-ros2.git
+    version: 987296360e162d0872a38a10a10e36e939d30635
+  RAMMP-docker:
+    type: git
+    url: https://github.com/rammp-org/RAMMP-docker.git
+    version: f04ce6e2b7371a0c1c6f063a2c955e58252815b4
+  kinova-gen3-driver:
+    type: git
+    url: https://github.com/rammp-org/kinova-gen3-driver.git
+    version: 69f808610f159930fea1d7ef32b6f536d06bd5f4
+  RAMMP-CuRobo:
+    type: git
+    url: https://github.com/rammp-org/RAMMP-CuRobo.git
+    version: 2564b0e717a0f2c79c98f0f5a33b930379f38e3e
+  kinova-gen3-ros2:
+    type: git
+    url: https://github.com/rammp-org/kinova-gen3-ros2.git
+    version: e4de54a7ec36fac6eb954f73caeea7d4eb89fe75
