@@ -1,0 +1,11 @@
+{
+  "set": "nightly-20261218",
+  "stack": "kinova-arm",
+  "generated": "2026-12-18T11:22:59.976379+00:00",
+  "images": {
+    "rammp-base": "sha256:66dc2fe9a0c2532dee52c82ccb5200286823d90e5708c37c80c9a473d6f73270",
+    "rammp-cuda": "sha256:c99a567f73b7e66388d248e30c798893e460c8c50b884f6cf7eb2605a3034545",
+    "rammp-curobo": "sha256:0885066c6e8485bc276dee9aed9b78921aeee103e126f166c704af03ab9f664d",
+    "kinova-gen3-ros2": "sha256:869589969a3884db79123e0a4c52cfe1b215eb051265332d8da7cf6504fb1285"
+  }
+}
